@@ -8,7 +8,7 @@ We strive to:
 * **Be Transparent.** We hold honesty in the highest regard. We are open about not having all the answers and ask questions when needed.
 * **Be Humble.** We recognize and accept our own limitations while remaining grateful for what we have already achieved. 
 
-Posting Guidelines
+**Posting Guidelines**
 
 * 1:5 Rule: For every 5 posts that a person makes, 1 of those post can be geared towards making a profit in some way.
 * Non-threatening - Under 30 Changemakers encourages active discussions in our groups, even those about controversial topics, but the community can only flourish if all members feel welcome and safe. We will not tolerate:
